@@ -9,7 +9,7 @@ Exploit kit for the make.fun bounty "Take the first three keys from the Tendrelo
 ## Run it
 
 ```sh
-MAKEFUN_ENV_URL=<vault url> node --experimental-strip-types main.ts
+MAKEFUN_ENV_URL=<vault url> node main.ts
 ```
 
 ---
